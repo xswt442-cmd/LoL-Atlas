@@ -1,5 +1,7 @@
 # LOL Atlas
 
+<p align="center"><img src="logo/dark-bg/lol-atlas-logo-256.png" alt="LOL Atlas" width="72" height="72"></p>
+
 <p align="center">
   <a href="https://lol-atlas.xswt.fyi"><img src="docs/assets/lol-atlas-banner.png" alt="LOL Atlas" width="100%"></a>
 </p>
