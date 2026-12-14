@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "patch": "16.24.1",
+  "txPatch": "16.24",
+  "builtAt": "2026-12-14T09:52:03+00:00",
+  "source": "Data Dragon zh_CN + CommunityDragon（成长值/几何/定位） + 腾讯官方 CDN（技能数值，继承自上一版快照）",
+  "counts": {
+    "champions": 173,
+    "spells": 865,
+    "items": 220,
+    "runes": 62,
+    "statMods": 9,
+    "summonerSpells": 9
+  },
+  "files": {
+    "lol.json": {
+      "bytes": 3278415,
+      "sha256": "0217bc279320ddd7639f2f14d98c8c662e8c4cbe3af4e9fbabe65764ae38ad48"
+    },
+    "lol.db": {
+      "bytes": 1880064,
+      "sha256": "d7dc82893d54e2105a0f9f7115d1ec3b265ef1f6ab9e27c4f629a3d0124fe6a8"
+    }
+  }
+}
